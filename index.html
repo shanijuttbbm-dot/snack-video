@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<title>Snack Video</title>
+<title>SnackReels</title>
 <style>
   :root {
     --bg: #09090b;
@@ -328,7 +328,7 @@
       <div class="brand-badge">
         <svg class="icon" viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg>
       </div>
-      <h1 class="brand-title">Snack Video</h1>
+      <h1 class="brand-title">SnackReels</h1>
     </div>
     <p class="muted" style="margin:0;">Watch, create, and connect through short videos.</p>
     <div class="auth-card col">
@@ -1188,7 +1188,7 @@ function createPostElement(v, isViewer = false) {
   shareBtn.onclick = async e => {
     e.stopPropagation();
     try {
-      if (navigator.share) await navigator.share({ title: "Snack Video", text: v.caption || "Check this video!", url: v.videoUrl });
+      if (navigator.share) await navigator.share({ title: "SnackReels", text: v.caption || "Check this video!", url: v.videoUrl });
       else {
         const ta = document.createElement("textarea");
         ta.value = v.videoUrl;
@@ -1243,7 +1243,7 @@ function renderFeed() {
     box.innerHTML = `<div class="empty" style="padding-top:120px;">${
       feedMode === "following"
         ? "No videos from people you follow yet. Discover creators!"
-        : "No videos yet. Tap + to upload your first Snack Video!"
+        : "No videos yet. Tap + to upload your first SnackReels video!"
     }</div>`;
     return;
   }
